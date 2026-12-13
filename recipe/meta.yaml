@@ -1,6 +1,6 @@
 {% set version = "3.4.0" %}
 {% set major_minor_version = '.'.join(version.split('.')[:2]) %}
-{% set version_nodots = ''.join(version.split('.')) %}
+{% set version_nodots = ''.join(version.split('.')).rstrip('0') %}
 
 package:
   name: wxwidgets
